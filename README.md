@@ -1,4 +1,4 @@
-### Hi, I'm Jake (`@10o0o`) — AI Systems & Backend Engineer
+### Hi, I'm Jake (`@10o0o`) — AI Systems & FullStack Engineer
 
 Building minimal AI coding infrastructure, controlled evaluation harnesses, and developer tools in **Rust** and **TypeScript**.
 
