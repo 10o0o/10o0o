@@ -8,8 +8,9 @@ Building minimal AI coding infrastructure, Harbor-based evaluation logs, and dev
 
 | Project | Summary |
 | :--- | :--- |
-| **[baekji](https://github.com/10o0o/baekji)** | 9.5 MB single-binary Rust coding agent (`1.9 ms` startup, `5.4 MB` RSS, 4 core tools). Cuts 1-turn prompt overhead by 3.8–11x and API cost by up to 62% while matching or outperforming official CLIs on Harbor TB-2.1 (72/89 vs dsh 70/89; Hard-30 26/30 vs Codex 25/30) ([1,934-trial logs](https://github.com/10o0o/agent-harness-lab)). |
-| **[Inktrim](https://inktrim.com)** | Technical blogging platform built with native Markdown, RSS, `llms.txt`, and agent-friendly editing workflows. |
+| **[baekji](https://github.com/10o0o/baekji)** | 9.5 MB single-binary Rust coding agent (`1.9 ms` startup, `5.4 MB` RSS, 4 core tools). Evaluated on official Harbor 0.32.0 TB-2.1 (72/89 vs dsh 70/89 with 32.6% lower cost; Hard-30 26/30 vs Codex 25/30 with 39.1% lower peak context) ([1,954-trial logs](https://github.com/10o0o/agent-harness-lab)). |
+| **[Inktrim](https://10o0o.inktrim.com)** | Multi-tenant technical blogging platform (Next.js, TypeScript, SQLite) with domain-scoped workspaces, split log view, `llms.txt`, and CLI/agent editing APIs. |
+| **TAKT** | Real-time 4-key web rhythm game (Canvas, Web Audio, WebSocket multiplayer) with a ~153M-parameter PyTorch chart-generation model trained on 17,733 public charts. |
 
 #### Latest from [10o0o.inktrim.com](https://10o0o.inktrim.com)
 
