@@ -15,11 +15,11 @@ Building minimal AI coding infrastructure, Harbor-based evaluation logs, and dev
 #### Latest from [10o0o.inktrim.com](https://10o0o.inktrim.com)
 
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-30` [한창 치던 곡이 왜 처음부터 리셋됐을까: 실시간 세션 격리와 멀티플레이](https://10o0o.inktrim.com/blog/takt-engine-03-multiplayer-and-session-isolation)
+- `2026-12-29` [브라우저에서 네이티브 4K 리듬게임 만들기: 60fps 엔진부터 멀티플레이 서버까지](https://10o0o.inktrim.com/blog/takt-web-engine-intro)
+- `2026-12-31` [9.5 MB로 공식 하네스와 맞서다: 초경량 Rust 에이전트 백지(baekji)](https://10o0o.inktrim.com/blog/baekji-intro)
 - `2026-12-31` [프로토타입에서 실전 에이전트로: OS 샌드박스, TUI, 배포](https://10o0o.inktrim.com/blog/baekji-05-sandbox-tui-and-open-source-release)
 - `2026-12-31` [초기 Rust 하네스, Pi, Codex CLI 12회 동시 비교 기록](https://10o0o.inktrim.com/blog/log-baekji-12-exp18-4way-bench)
-- `2026-12-31` [공식 API 3종과 최상위 모델 검증: 직접 잡은 코어 버그 4건](https://10o0o.inktrim.com/blog/baekji-03-wires-frontier-and-self-fixes)
-- `2026-12-31` [9.5 MB로 공식 하네스와 맞서다: 초경량 Rust 에이전트 백지(baekji)](https://10o0o.inktrim.com/blog/baekji-intro)
-- `2026-12-31` [고정 오버헤드를 200배 줄였다: 첫 동시 비교에서 드러난 비용과 속도](https://10o0o.inktrim.com/blog/baekji-02-exp18-4way-bench-and-server-tier)
 <!-- BLOG-POST-LIST:END -->
 
 ---
